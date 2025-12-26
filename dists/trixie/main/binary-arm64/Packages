@@ -1,0 +1,134 @@
+Package: librockchip-mpp-dev
+Priority: optional
+Section: libdevel
+Installed-Size: 257
+Maintainer: Randy Li <randy.li@rock-chips.com>
+Architecture: arm64
+Source: mpp
+Version: 1.6.1-0
+Depends: librockchip-mpp1 (= 1.6.1-0)
+Filename: pool/main/m/mpp/librockchip-mpp-dev_1.6.1-0_arm64.deb
+Size: 56804
+MD5sum: 32f1920892195b09adf62c5d9281acc6
+SHA1: 5ac01ed71c80600dcc9f02f105dc1bb833464e82
+SHA256: a4c74099ccc725a2f323017b9e335dfb23e8eafe98676899b1a5d0815091c6ff
+SHA512: 61cf83dbd5866d008d06f707f0294f076084e027536e5f557e55810cd715326fe18d15506a0b19fd463f33e8f57f80ec1993cd6d88172d9531bb7e991f94205c
+Description: Media Process Platform
+Homepage: http://www.rock-chips.com
+Multi-Arch: same
+
+Package: librockchip-mpp1
+Priority: optional
+Section: libs
+Installed-Size: 36603
+Maintainer: Randy Li <randy.li@rock-chips.com>
+Architecture: arm64
+Source: mpp
+Version: 1.6.1-0
+Depends: libc6 (>= 2.40), libgcc-s1 (>= 3.0), libstdc++6 (>= 5)
+Filename: pool/main/m/mpp/librockchip-mpp1_1.6.1-0_arm64.deb
+Size: 1945244
+MD5sum: b3d584454c78bfd65f0698c4be69f6b3
+SHA1: 23dee2bdd13bea06ba6c4a928854b207c9d2e477
+SHA256: 34f9c104b8d825e830262d3009e0624adc322241f00cb7365a917b84ce1ad2c5
+SHA512: 58cac8f4e6f5f8b95e952feb80258c3ec75c3084b9c15d601685a15a685eb9deb4cc681323ee74386ec3aea38c795653394cc8dde0d97a314fa4237e5a957dd1
+Description: Media Process Platform
+Homepage: http://www.rock-chips.com
+Multi-Arch: same
+
+Package: librockchip-mpp1-dbgsym
+Priority: optional
+Section: debug
+Installed-Size: 3107
+Maintainer: Randy Li <randy.li@rock-chips.com>
+Architecture: arm64
+Source: mpp
+Version: 1.6.1-0
+Depends: librockchip-mpp1 (= 1.6.1-0)
+Filename: pool/main/m/mpp/librockchip-mpp1-dbgsym_1.6.1-0_arm64.deb
+Size: 2946876
+MD5sum: 36e2f15e66f76c49312e947975f56201
+SHA1: 52beae367ce4e8409575f7f23d8c250fc9cd14c6
+SHA256: e62e8c5040ca35b5425086b1e1f6dea92570dc615f26614a0928dfc29825fcfe
+SHA512: 68cdef0fa6f7ddb8f424ac4a7d4d5977ce22ed4c0786debb41c8a5078e97554b829a685624b60b87773976c4330566804db5eaf1b084928d5949623cce5d2c73
+Description: debug symbols for librockchip-mpp1
+Auto-Built-Package: debug-symbols
+Build-Ids: c6da8a97fe91420118fd13968b29bcdf218be1f4
+Multi-Arch: same
+
+Package: librockchip-vpu0
+Priority: optional
+Section: libs
+Installed-Size: 158
+Maintainer: Randy Li <randy.li@rock-chips.com>
+Architecture: arm64
+Source: mpp
+Version: 1.6.1-0
+Depends: libc6 (>= 2.34), librockchip-mpp1 (>= 1.6.1), libstdc++6 (>= 5)
+Filename: pool/main/m/mpp/librockchip-vpu0_1.6.1-0_arm64.deb
+Size: 37168
+MD5sum: 9d90a74ffc9129728fbe5cfbd05d7eb7
+SHA1: d26b33ef6c587f333e86f0e992d160f3b489deb3
+SHA256: 9e54d66c5ca4c8cda2d6d61e8188b71a0d275b87e0128deba7cee6eba648ee7f
+SHA512: 31e38b29bdd477e9972bac9621066c18612e73921910add53dbf1860340ee640b1a6f1ca868f5e60c3048d1f7b01e2c91a5a8d5d815081e618d5a01d0bb95de1
+Description: Media Process Platform
+Homepage: http://www.rock-chips.com
+Multi-Arch: same
+
+Package: librockchip-vpu0-dbgsym
+Priority: optional
+Section: debug
+Installed-Size: 101
+Maintainer: Randy Li <randy.li@rock-chips.com>
+Architecture: arm64
+Source: mpp
+Version: 1.6.1-0
+Depends: librockchip-vpu0 (= 1.6.1-0)
+Filename: pool/main/m/mpp/librockchip-vpu0-dbgsym_1.6.1-0_arm64.deb
+Size: 79408
+MD5sum: 64190587c5949255064117ffcb00899e
+SHA1: 45921ef5996ea6322aa37d06e0c04138bed0e666
+SHA256: b8b97b532a6e4ba7de116533a5ca1732185437fd86a878a5f7810f176270ecc5
+SHA512: 7aae0b91fc4302844f7dbc26d8f9706b04fe111f181e231c3c859a95d9bf94c0d2821135ac140439a1fce9d5dae43c1b4189b1514f611454ce34afb29e6f68ba
+Description: debug symbols for librockchip-vpu0
+Auto-Built-Package: debug-symbols
+Build-Ids: 2dac449d5acd2114acccc5c3e04c70b924c8b984
+Multi-Arch: same
+
+Package: rockchip-mpp-demos
+Priority: optional
+Section: libs
+Installed-Size: 1089
+Maintainer: Randy Li <randy.li@rock-chips.com>
+Architecture: arm64
+Source: mpp
+Version: 1.6.1-0
+Depends: librockchip-mpp1 (= 1.6.1-0), librockchip-vpu0 (= 1.6.1-0)
+Filename: pool/main/m/mpp/rockchip-mpp-demos_1.6.1-0_arm64.deb
+Size: 118288
+MD5sum: c5f3b1fa94d40f68b3a3ee2891c471b5
+SHA1: 7c320c5ef4c0e6c528ef64e842e84159b504d6c7
+SHA256: 032fa587174630a51eabadf422ad86f9062fdfb2d63e3463f3ef76555a7a5563
+SHA512: 6f963a38b1f2a025140452af679537bef8f017de6f1fade457abb0aa4c6d4f3606d6c74ff8e2e309530d3d24eeef80994c696f23409c4efa60a4c99f7aec6bee
+Description: Media Process Platform Demos
+Homepage: http://www.rock-chips.com
+
+Package: rockchip-mpp-demos-dbgsym
+Priority: optional
+Section: debug
+Installed-Size: 1397
+Maintainer: Randy Li <randy.li@rock-chips.com>
+Architecture: arm64
+Source: mpp
+Version: 1.6.1-0
+Depends: rockchip-mpp-demos (= 1.6.1-0)
+Filename: pool/main/m/mpp/rockchip-mpp-demos-dbgsym_1.6.1-0_arm64.deb
+Size: 639516
+MD5sum: cc6ad400abb0aae897caaabd9dc6e1b2
+SHA1: e0a942f85b73d44b932c41a6c1e8367e9a9bafbb
+SHA256: 9c29336f1ed40b67c669199b4acff4e0a186348d52b3c72d1c72748352e12672
+SHA512: 92e4d3435763c52f0f25ace6cae76421fb5a2222a21d4ca0e61caeb582bb0757754538b9c5119e53268dc84f9f5c2db809c6d00eebc74a63bb9e22161429580f
+Description: debug symbols for rockchip-mpp-demos
+Auto-Built-Package: debug-symbols
+Build-Ids: 0a1a94eaca8fe98d1bece7fe97541079577ec106 1238c5d6a3fcb1b8639a2fa1cd74974c9da47d92 27da4c831c1efc92aa27c24558c2c02ace94c6da 49905afcb64915b23625085da442d45744f09113 64ca1eb31ecdf0e4769980e68fcc8a6390cf0380 759ccfbdcd8036f5b9c931c7c51582cb7adfd21a 861b1d581cb1e637abc012d4463c1bcf9c803730 ae445b86796cb1b6f0b950f6fbd839081ccd7af6 ba6c036da3835fdc57dde66278bcdad11bef9e4b
+

@@ -1,0 +1,5 @@
+Origin: . trixie
+Label: . trixie
+Archive: trixie
+Architecture: arm64
+Component: main

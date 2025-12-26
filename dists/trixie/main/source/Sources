@@ -1,0 +1,32 @@
+Package: mpp
+Binary: librockchip-mpp-dev, librockchip-mpp1, librockchip-vpu0, rockchip-mpp-demos
+Version: 1.6.1-0
+Maintainer: Randy Li <randy.li@rock-chips.com>
+Build-Depends: debhelper (>= 13), cmake, dh-exec
+Architecture: any
+Standards-Version: 4.6.2
+Format: 3.0 (quilt)
+Directory: pool/main/m/mpp
+Files:
+ 37656aebacd5f96c64f338de4157a649 5980 mpp_1.6.1-0.debian.tar.xz
+ 7e85907ce9ea514a92f715ee542fbfe3 1768 mpp_1.6.1-0.dsc
+ 25e0f6d901b6d89f169fd7dd6c55d39e 4462141 mpp_1.6.1.orig.tar.gz
+Checksums-Sha1:
+ fe0186ebf565045b20b6422556b4106585f4d037 5980 mpp_1.6.1-0.debian.tar.xz
+ 2d1acc00b9300b36d5999f612984034722aaf921 1768 mpp_1.6.1-0.dsc
+ 68d41486ec71755d76c90d48c6aacfa67dddfdaf 4462141 mpp_1.6.1.orig.tar.gz
+Checksums-Sha256:
+ 804db9cd0788fa25e50b801297b103148fcb5deb15721cfbb4f6e4a7b18d4cb5 5980 mpp_1.6.1-0.debian.tar.xz
+ 2e802465f59dfccf29cbfe59006672647749cf874b796f3474753b813bee2061 1768 mpp_1.6.1-0.dsc
+ 52645e5b5ec3b20bd54f2aa4e17ab78b8570fa44316c88cbd1323ac8a3091197 4462141 mpp_1.6.1.orig.tar.gz
+Checksums-Sha512:
+ 22e69932c30c8f3c068d117148c3c67fe090ae0348c72f73588c84b264c537f81ab6ce7a5f387aedd1ef5144ad78e42ad83a32aa511dceb9bad5442fb131e9ea 5980 mpp_1.6.1-0.debian.tar.xz
+ 8ca784b4c2119789cf06ea43ee2c9764dc4057c3cd56d0179c31e5333a2f3712db227247d88d0b2ebe4cc646572765b614d23e51ad659f3fe7519548f1048b1a 1768 mpp_1.6.1-0.dsc
+ 731e358c4cec28af3d567c9116c8193c6345f2720eb2f31ef5ffc36b4483e5fe59a3b259f3c9692fa27d18e0318a716913b8441146bda53e17912a171f66c610 4462141 mpp_1.6.1.orig.tar.gz
+Homepage: http://www.rock-chips.com
+Package-List:
+ librockchip-mpp-dev deb libdevel optional arch=any
+ librockchip-mpp1 deb libs optional arch=any
+ librockchip-vpu0 deb libs optional arch=any
+ rockchip-mpp-demos deb libs optional arch=any
+
